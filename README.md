@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/adler-32/)** | **[npm](https://www.npmjs.com/package/@stackline/adler-32)** | **[Issues](https://github.com/alexandroit/stackline-adler-32/issues)** | **[Repository](https://github.com/alexandroit/stackline-adler-32)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -29,7 +29,7 @@ Emphasis on correctness, performance, and IE6+ support.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/adler-32@1.0.2` |
+| Package | `@stackline/adler-32@1.0.3` |
 | Supported Node.js | `>=20.19.0` |
 | Module entry | `adler32.js` (CommonJS) |
 | Runtime dependencies | 0 direct dependencies |

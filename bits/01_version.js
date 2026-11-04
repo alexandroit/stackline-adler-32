@@ -1,1 +1,1 @@
-ADLER32.version = '1.0.1';
+ADLER32.version = '1.0.3';
