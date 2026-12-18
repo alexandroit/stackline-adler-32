@@ -1,6 +1,6 @@
 {
   "name": "@stackline/adler-32",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "author": "sheetjs",
   "description": "ADLER-32 checksums for strings and byte buffers, with the SheetJS adler-32 API",
   "keywords": [
@@ -49,8 +49,10 @@
   },
   "overrides": {
     "mocha": {
-      "glob": "14.0.3",
-      "minimatch": "11.0.4"
-    }
+      "glob": "14.0.9",
+      "minimatch": "11.0.18"
+    },
+    "glob@>=14.0.0 <15.0.0": "14.0.9",
+    "minimatch@>=11.0.0 <12.0.0": "11.0.18"
   }
 }
